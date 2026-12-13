@@ -1,0 +1,16 @@
+site_name: Sebastian Skarbek · Security engineering journey 
+site_url: https://Kafka2026.github.io/homelab/
+repo_url: https://github.com/Kafka2026/homelab 
+exclude_docs: _templates/
+theme:
+ name: material
+ features: [navigation.tabs, navigation.top, content.code.copy]
+nav:
+ - Home: index.md
+ - Roadmap: roadmap/index.md
+ - Homelab: homelab/index.md
+ - Projects: projects/index.md
+ - AI: ai/index.md
+ - Writeups: writeups/index.md
+ - Log: log/index.md 
+markdown_extensions: [admonition, tables, attr_list]
