@@ -1,4 +1,4 @@
-# Sebastian Skarbek
+# Cyber Kafka
 
 Join me as I start from scratch to explore the world of 
 security engineering! 
