@@ -4,6 +4,8 @@ repo_url: https://github.com/Kafka2026/homelab
 exclude_docs: _templates/
 theme:
  name: material
+ color_mode: auto
+ user_color_mode_toggle:
  features: [navigation.tabs, navigation.top, content.code.copy]
 nav:
  - Home: index.md
