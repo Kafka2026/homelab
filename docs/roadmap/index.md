@@ -1,12 +1,15 @@
 # Roadmap
 
-A 20-month plan to move into cybersecurity engineering, starting December 2026. I'm aiming at defensive and cloud security, with AI as a core skill that I use, build with, and secure. Public work at the end of every phase is what makes it real.
+A 20-month plan to move into cybersecurity engineering, starting December 2026. I'm aiming at defensive and cloud security, with AI as a core skill.
 
-*Full plan: [add your roadmap link here].*
+My roadmap centers around projects to apply and continuously practice what I learn. 
+I am also pursuing relevant certifications as I master theory and skills along the way. 
+
+*Learn more about my approach here: [Cybersecurity engineering roadmap](cybsecurity_engineer_roadmap_14_12_26).*
 
 ## Where I am
 
-**Current phase:** Phase 0, Setup · **Month:** 0 of 20 · **Last updated:** YYYY-MM-DD
+**Current phase:** Phase 0, Setup and habits · **Month:** 0 of 20 · **Last updated:** 2026-12-14
 
 ## Phases
 
@@ -15,7 +18,7 @@ Months are counted from December 2026. Calendar dates are approximate.
 | Phase | Months | Status | What I published |
 |---|---|---|---|
 | 0 Setup and habits | 0 to 0.5 | In progress | |
-| 1 Linux | 0.5 to 2.5 | Planned | |
+| 1 Linux | 0.5 to 2.5 | In progress | |
 | 2 Networking and CCNA | 2 to 6.5 | Planned | |
 | Python and bash (alongside) | 2 to 14 | Planned | |
 | 3 Security foundations | 6.5 to 8.5 | Planned | |
@@ -24,7 +27,8 @@ Months are counted from December 2026. Calendar dates are approximate.
 | 6 Cloud security engineering | 13.5 to 19 | Planned | |
 | AI track (alongside) | 0.5 to 20 | Planned | |
 
-Status values: Planned, In progress, Done. Link each finished phase to its write-ups and repos.
+Status values: Planned, In progress, Done.
+Each phase links out to its write-ups and repos.
 
 ## Certifications
 
@@ -35,7 +39,7 @@ Status values: Planned, In progress, Done. Link each finished phase to its write
 | Month 13.5 (~Jan 2028) | CyberDefenders CCD L1 | Planned |
 | Month 17.5 (~May 2028) | AWS Solutions Architect Associate | Planned |
 
-Add the date earned and a verification link as each one is done.
+Date earned and verification links to be added on completion.
 
 ## Checkpoints
 
@@ -45,10 +49,10 @@ Add the date earned and a verification link as each one is done.
 
 ## What I'm doing differently as I learn
 
-A short running list of changes to the plan and why. Employers like seeing that you adjust.
+A short running list of changes to the plan and why. 
 
 - YYYY-MM-DD: change, reason.
 
 ---
 
-*Last updated: YYYY-MM-DD*
+*Last updated: 2026-12-14*

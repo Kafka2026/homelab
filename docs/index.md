@@ -1,5 +1,12 @@
 # Sebastian Skarbek
 
-Starting from scratch to explore the world of security engineering. Blue team and cloud security, building and securing with AI along the way.
+Join me as I start from scratch to explore the world of 
+security engineering! 
 
-Start with the [Roadmap](roadmap/index.md) or the [Homelab](homelab/index.md).
+Key interests: Blue team and cloud security, building and 
+securing with AI along the way.
+
+Start with the [Roadmap](roadmap/index.md) or the 
+[Homelab](homelab/index.md).
+
+Check out my latest activities in the [Logs](logs/index.md).

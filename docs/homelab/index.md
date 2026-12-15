@@ -1,6 +1,6 @@
 # Homelab
 
-My homelab is where I practice what I'm studying: Linux, networking, detection, and cloud security. This page shows how it's built today and how it got here.
+My homelab is where I practice what I'm studying: Linux, networking, detection, and cloud security. This page outlines my current setup and how I've built the lab over time.
 
 !!! note "Sanitized on purpose"
     Addresses, hostnames, and identifiers on this site are placeholders. The design is real; the details are not.
@@ -10,31 +10,30 @@ My homelab is where I practice what I'm studying: Linux, networking, detection, 
 - Run everything I study, from Linux and networking through detection engineering and cloud.
 - Route all lab traffic through a firewall I configure and can read the logs of.
 - Build machines from scripts and code so they can be rebuilt, not hand-tuned.
-- Measure what works. Detections get tested, and AI tools get scored against my own verdicts.
+- Measure what works: test detections and score AI tools against my own verdicts.
 
-## Current architecture
+## Current architecture - WIP (Begins with Phase 2)
 
-![Homelab architecture](../assets/homelab-architecture-v1.png)
+![Homelab architecture - diagram placeholder](../assets/homelab-architecture-v1.png)
 
-*Diagram last updated: YYYY-MM-DD. Older versions are in the [change history](#change-history).*
+*Diagram last updated: TBD. Older versions are in the [change history](#change-history).*
 
-Three or four sentences: how traffic gets in, where the firewall sits, what's on each segment, and where logs go.
+Notes on what to summarize: how traffic gets in, where the firewall sits, what's on each segment, and where logs go.
 
 ## Hardware
 
 | Device | Role | Specs | Notes |
 |---|---|---|---|
-| Laptop | Daily driver and lab host | Ryzen AI 9 HX 370, 32 GB RAM, 1 TB SSD, Fedora | Btrfs snapshots (Snapper) plus restic to an external drive |
-| Proxmox host | Virtualization | Add your hardware | Phase 1 |
-| Network gear | Switching and routing | Add your model | VLAN support? |
+| Laptop | Daily driver and lab host | Ryzen AI 9 HX 370, 32 GB RAM, 2 TB SSD, Fedora | Placeholder for backup information - pending progress from Phase 0 |
+| Proxmox host | Virtualization | Add hardware here | Phase 1 |
+| Network gear | Switching and routing | Add model(s) here | VLAN support? |
 
 ## Build timeline
-
 Each service appears when its roadmap phase starts. Update the status as you go: Planned, In progress, Running, Retired.
 
 | Phase | Service | Purpose | Status | Write-up |
 |---|---|---|---|---|
-| 0 | Fedora hardening, SSH keys, backups | Safe base machine | Planned | |
+| 0 | Fedora hardening, SSH keys, backups | Safe base machine | In Progress | |
 | 1 | Proxmox, one VM, one container | Virtualization basics | Planned | |
 | 1 | Navidrome (container) | A real service to run and patch | Planned | |
 | 1 | Local LLM (llama.cpp as a systemd service) | Private AI, runs through reboots | Planned | |
@@ -48,9 +47,9 @@ Each service appears when its roadmap phase starts. Update the status as you go:
 | 5 | Honeypot (Cowrie) | Real attack traffic into Wazuh | Planned | |
 | 6 | AWS account baseline in Terraform | Cloud security as code | Planned | |
 
-## Network plan
+## Network plan - WIP
 
-*Draft. Finalize in Phase 2 when you build VLANs and firewall rules, then publish the rules with an explanation of each allow.*
+*Draft. Finalize in Phase 2 when VLANs and firewall rules are built, then publish the rules with an explanation of each allow.*
 
 | VLAN | Name | Subnet | Purpose | Internet access |
 |---|---|---|---|---|
@@ -71,7 +70,7 @@ Rule of thumb: default deny between VLANs, with every allow rule documented.
 
 ## Change history
 
-Newest first. Add a line whenever the lab changes in a way that matters.
+Newest entries first. Lines added whenever the lab changes in a way that matters.
 
 | Date | Change | Why | Link |
 |---|---|---|---|
@@ -85,4 +84,4 @@ Newest first. Add a line whenever the lab changes in a way that matters.
 
 ---
 
-*Last updated: YYYY-MM-DD*
+*Last updated: 2026-12-14*
