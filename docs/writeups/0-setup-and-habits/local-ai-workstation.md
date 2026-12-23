@@ -3,6 +3,7 @@
 *0 Setup and habits · updated 2026-12-22*
 
 !!! info "At a glance"
+
     **Roadmap phase:** 0 Setup and habits
     **Ship-it item:** Write up the setup I built: llama.cpp, sandboxed agents, and why each safeguard exists.
     **Status:** Complete · **Dates:** 2026-12-18 to 2026-12-20
@@ -12,6 +13,7 @@
 ## Objective
 
 Run a local AI model and two AI agents on my own laptop to support my learning goals:
+
 - Perform AI agentic workflows with relevant security considerations
 - Perform system troubleshooting
 - Help me to organize, manage, and practice against my learning roadmap in a structured Obsidian environment
@@ -23,6 +25,7 @@ I don't want to give the AI model and agents free reign over my entire file syst
 ![Diagram of the setup](../../assets/local_ai_workstation_1.png)
 
 One model server runs on the laptop's GPU and serves three agent setups:
+
 1. **Hermes (`default` profile)** reads the web, but its commands run in a container that sees only my notes and projects. 
 2. **OpenCode** runs in its own container and sees one coding project at a time. 
 3. **Hermes  (`host`profile)** works on the local file system with command restrictions and its web tools turned off.
@@ -119,7 +122,7 @@ OpenCode's [security policy](https://github.com/sst/opencode/blob/dev/SECURITY.m
 
 **What it doesn't cover:**
 
-- The deny rules on the `host` profile aren't a guarante: running unverified code could still get around them.
+- The deny rules on the `host` profile aren't a guarantee: running unverified code could still get around them.
 - The OpenCode container shares the laptop's network.
 - Negligence with storing secrets and sensitive information. Agents can read any provided keys and information in the folders I'be mounted.
 
