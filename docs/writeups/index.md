@@ -1,3 +1,3 @@
 # Writeups
 
-This page is currently under construction.
+- 2026-12-22 · *Creating a Local AI Workstation* [Build summary and outline](../0-setup-and-habits/local-ai-workstation.md)
