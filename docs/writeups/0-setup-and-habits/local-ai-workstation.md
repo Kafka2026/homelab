@@ -20,7 +20,7 @@ I don't want to give the AI model and agents free reign over my entire file syst
 
 ## Setup
 
-![Diagram of the setup](assets/local-ai-workstation-1.png)
+![Diagram of the setup](/assets/local_ai_workstation_1.png)
 
 One model server runs on the laptop's GPU and serves three agent setups:
 1. **Hermes (`default` profile)** reads the web, but its commands run in a container that sees only my notes and projects. 
@@ -151,17 +151,17 @@ I later switched to a smaller model (`UD-Q4_K_XS)` to save memory with similar r
 
 **Sandbox check:** Hermes reported Debian 13, an empty home folder, and only `projects/` and `vault/` in its workspace.
 
-![Hermes sandbox check](assets/local-ai-workstation-2.png)
+![Hermes sandbox check](assets/local_ai_workstation_2.png)
 
 **Failing safely:** when the container couldn't start, Hermes ran nothing. It didn't fall back to the real system.
 
 **API key check:** `401` without the key, `200` with it. 
 
-![API key check](assets/local-ai-workstation-3.png)
+![API key check](assets/local_ai_workstation_3.png)
 
 **`host` profile check:** `curl -I https://example.com` is refused. 
 
-![Blocked curl on the host profile](assets/local-ai-workstation-4.png)
+![Blocked curl on the host profile](assets/local_ai_workstation_4.png)
 
 ## AI use
 
