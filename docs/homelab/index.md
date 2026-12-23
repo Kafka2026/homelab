@@ -36,7 +36,7 @@ Each service appears when its roadmap phase starts. Update the status as you go:
 | 0 | Fedora hardening, SSH keys, backups | Safe base machine | In Progress | |
 | 1 | Proxmox, one VM, one container | Virtualization basics | Planned | |
 | 1 | Navidrome (container) | A real service to run and patch | Planned | |
-| 1 | Local LLM (llama.cpp as a systemd service) | Private AI, runs through reboots | Planned | |
+| 1 | Local LLM (llama.cpp server) | Private AI | Done |[Local AI Workstation](../writeups/0-setup-and-habits/local-ai-workstation.md)|
 | 2 | pfSense or OPNsense | All lab traffic routed and logged | Planned | |
 | 2 | Wireshark, optional Security Onion or Zeek | See what the network does | Planned | |
 | 3 | Active Directory lab (Windows Server and client) | Identity and group policy practice | Planned | |
