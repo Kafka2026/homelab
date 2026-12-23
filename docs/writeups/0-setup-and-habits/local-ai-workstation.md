@@ -4,11 +4,11 @@
 
 !!! info "At a glance"
 
-    **Roadmap phase:** 0 Setup and habits
-    **Ship-it item:** Write up the setup I built: llama.cpp, sandboxed agents, and why each safeguard exists.
-    **Status:** Complete · **Dates:** 2026-12-18 to 2026-12-20
-    **Skills:** Linux administration, Podman, SELinux, least privilege, secrets handling, performance tuning
-    **Maps to:** 0.3 A learning loop that runs itself, A1.2 Local models and sandboxed agents
+    - **Roadmap phase:** 0 Setup and habits
+    - **Ship-it item:** Write up the setup I built: llama.cpp, sandboxed agents, and why each safeguard exists.
+    - **Status:** Complete · **Dates:** 2026-12-18 to 2026-12-20
+    - **Skills:** Linux administration, Podman, SELinux, least privilege, secrets handling, performance tuning
+    - **Maps to:** 0.3 A learning loop that runs itself, A1.2 Local models and sandboxed agents
 
 ## Objective
 
