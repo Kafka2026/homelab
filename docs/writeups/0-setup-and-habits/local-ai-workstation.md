@@ -18,7 +18,7 @@ Run a local AI model and two AI agents on my own laptop to support my learning g
 - Perform system troubleshooting
 - Help me to organize, manage, and practice against my learning roadmap in a structured Obsidian environment
 
-I don't want to give the AI model and agents free reign over my entire file system and I would like to implement safeguards to keep my files secure.
+I don't want to give the AI model and agents free rein over my entire file system and I would like to implement safeguards to keep my files secure.
 
 ## Setup
 
@@ -28,7 +28,7 @@ One model server runs on the laptop's GPU and serves three agent setups:
 
 1. **Hermes (`default` profile)** reads the web, but its commands run in a container that sees only my notes and projects. 
 2. **OpenCode** runs in its own container and sees one coding project at a time. 
-3. **Hermes  (`host`profile)** works on the local file system with command restrictions and its web tools turned off.
+3. **Hermes (`host` profile)** works on the local file system with command restrictions and its web tools turned off.
 
 | Component                 | Role                   | Notes                                                                    |
 | ------------------------- | ---------------------- | ------------------------------------------------------------------------ |
@@ -60,7 +60,7 @@ Safeguards implemented:
 3. **Chose and tuned the model.** I benchmarked it with `llama-bench`, then watched memory with `free -h` while using the laptop normally.
 4. **Locked down the llama.cpp server.** I bound it to `127.0.0.1` and added an API key, stored in a file only my user can read.
 5. **Sandboxed Hermes.** I pointed its command runner at a Podman container, mounted two folders, and created the `host` profile.
-6. **Built a container image for OpenCode**.  This includes a launcher that only starts inside my projects folder.
+6. **Built a container image for OpenCode.** This includes a launcher that only starts inside my projects folder.
 7. **Tested build safeguards.** I asked the agents to do things they shouldn't be able to do.
 
 The core of the OpenCode launcher:
@@ -78,13 +78,13 @@ exec podman run --rm -it \
   localhost/opencode-box "$@"
 ```
 
-`--network=host` lets the container reach the model on `127.0.0.1`. ; this container isolates files, not the network.
+`--network=host` lets the container reach the model on `127.0.0.1`; this container isolates files, not the network.
 
 ## What broke
 
 **The "no web" agent reached the web**
 
-- **Symptom:** I asked the `host` profile to search the web, expecting it to fail. It ran `curl` to access web  search without asking me.
+- **Symptom:** I asked the `host` profile to search the web, expecting it to fail. It ran `curl` to access web search without asking me.
 - **Cause:** Turning off web tools doesn't remove the shell. Hermes only asks about commands that match its list of dangerous patterns, and plain `curl` wasn't listed.
 - **Fix:** I turned off every tool the profile didn't need, including desktop control, set approvals to manual, and added deny rules for `curl`, `wget` and URLs.
 - **How I found it:** I tested the boundary, then checked `/tools list` and the commands it had run.
@@ -124,7 +124,7 @@ OpenCode's [security policy](https://github.com/sst/opencode/blob/dev/SECURITY.m
 
 - The deny rules on the `host` profile aren't a guarantee: running unverified code could still get around them.
 - The OpenCode container shares the laptop's network.
-- Negligence with storing secrets and sensitive information. Agents can read any provided keys and information in the folders I'be mounted.
+- Negligence with storing secrets and sensitive information. Agents can read any provided keys and information in the folders I've mounted.
 
 ## Detecting vulnerabilities
 
@@ -150,7 +150,7 @@ These checks indicate that safeguards have slipped or the build needs patching:
 | Reading a prompt  | 911 tokens/s  | 686 tokens/s                                                                                                         |
 | Writing an answer | 27.4 tokens/s | 32.5 tokens/s                                                                                                        |
 
-I later switched to a smaller model (`UD-Q4_K_XS)` to save memory with similar read speeds and write speeds closer to  35 tokens/s.
+I later switched to a smaller model (`UD-IQ4_XS`) to save memory with similar read speeds and write speeds closer to 35 tokens/s.
 
 **Sandbox check:** Hermes reported Debian 13, an empty home folder, and only `projects/` and `vault/` in its workspace.
 
@@ -168,7 +168,7 @@ I later switched to a smaller model (`UD-Q4_K_XS)` to save memory with similar r
 
 ## AI use
 
-- **What the AI wrote or suggested:** Claude researched build options and outlined the setup guide, scripts and configs, and helped diagnose errors from the output I pasted in. It also polished up this write-up for brevity .
+- **What the AI wrote or suggested:** Claude researched build options and outlined the setup guide, scripts and configs, and helped diagnose errors from the output I pasted in. It also polished up this write-up for brevity.
 - **How I checked it was right:** I ran every step myself and tested the results. That's how I found that the `host` profile could still reach the web and other initial build steps that needed extra steps to secure.
 
 ## Next

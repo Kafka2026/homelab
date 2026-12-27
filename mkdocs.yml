@@ -13,4 +13,4 @@ nav:
  - AI: ai/index.md
  - Writeups: writeups/index.md
  - Log: log/index.md
-markdown_extensions: [admonition, tables, attr_list]
+markdown_extensions: [admonition, tables, attr_list, pymdownx.details, pymdownx.superfences, pymdownx.tasklist]
